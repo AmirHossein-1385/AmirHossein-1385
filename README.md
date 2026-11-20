@@ -59,6 +59,7 @@ developer = {
 
 ## 📚 Currently Learning
 
+* Docker
 * Django REST Framework
 * REST APIs
 * JavaScript

@@ -60,6 +60,7 @@ developer = {
 ## 📚 Currently Learning
 
 * Docker
+* Linux
 * Django REST Framework
 * REST APIs
 * JavaScript

@@ -130,4 +130,7 @@ Tech Stack: `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS`
   <a href="mailto:YOUR_EMAIL">
     <img src="https://img.shields.io/badge/Email-Arhn85555@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
+  <a href="https://www.linkedin.com/in/amirhossein-taghipour-35039b451/">
+  <img src="https://img.shields.io/badge/LinkedIn-AmirHossein Taghipour-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </p>

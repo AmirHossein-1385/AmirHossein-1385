@@ -25,7 +25,7 @@ developer = {
             "language": "Python",
             "framework": "Django",
             "database": ["PostgreSQL", "SQLite"],
-            "tools": ["Git", "GitHub"],
+            "tools": ["Git", "GitHub", "Docker", "Linux"],
         },
     }
 }
@@ -48,7 +48,7 @@ developer = {
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github" height="45">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux" height="45">
 </p>
 
 <p>
@@ -59,12 +59,11 @@ developer = {
 
 ## 📚 Currently Learning
 
-* Docker
-* Linux
-* Django REST Framework
-* REST APIs
-* JavaScript
-* Software Testing & Test Writing
+- Advanced Django
+- Django REST Framework (DRF)
+- RESTful API Development
+- Software Testing & Unit Testing
+- JavaScript
 
 ---
 
@@ -77,7 +76,6 @@ A **Django-based e-commerce platform** with product listings, category browsing,
 Tech Stack: `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS` · `JavaScript`
 
 🔗 [View Repository](https://github.com/AmirHossein-1385/shop)
-
 
 ---
 
@@ -99,7 +97,6 @@ Tech Stack: `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS`
 
 🔗 [View Repository](https://github.com/AmirHossein-1385/blog)
 
-
 ---
 
 ## 📊 My Activity
@@ -109,7 +106,7 @@ Tech Stack: `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS`
     src="https://github-stats-extended.vercel.app/api?username=AmirHossein-1385&theme=github_dark&show_icons=true"
     width="360"
   />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=AmirHossein-1385&theme=github-dark"
     width="360"
@@ -127,10 +124,17 @@ Tech Stack: `Python` · `Django` · `PostgreSQL` · `HTML` · `CSS`
 ## 📫 Connect With Me
 
 <p>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:Arhn85555@gmail.com">
     <img src="https://img.shields.io/badge/Email-Arhn85555@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
+
   <a href="https://www.linkedin.com/in/amirhossein-taghipour-35039b451/">
-  <img src="https://img.shields.io/badge/LinkedIn-AmirHossein Taghipour-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+    <img src="https://img.shields.io/badge/LinkedIn-AmirHossein%20Taghipour-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building reliable backends, solving problems, and growing every day.</i>
 </p>
